@@ -48,6 +48,7 @@
             btnKelolaKatalog.TabIndex = 0;
             btnKelolaKatalog.Text = "Kelola Katalog";
             btnKelolaKatalog.UseVisualStyleBackColor = false;
+            btnKelolaKatalog.Click += this.btnKelolaKatalog_Click;
             // 
             // btnLaporanKeuangan
             // 
@@ -59,7 +60,7 @@
             btnLaporanKeuangan.Size = new Size(316, 78);
             btnLaporanKeuangan.TabIndex = 1;
             btnLaporanKeuangan.Text = "Laporan Keuangan";
-            btnLaporanKeuangan.UseVisualStyleBackColor = false;
+            btnLaporanKeuangan.UseVisualStyleBackColor = false;            
             // 
             // btnKelolaTransaksi
             // 
