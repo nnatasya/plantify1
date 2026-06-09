@@ -6,7 +6,7 @@ using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
 
-namespace plantify
+namespace plantify.Views
 {
     public partial class FormDashboardCustomer : Form
     {

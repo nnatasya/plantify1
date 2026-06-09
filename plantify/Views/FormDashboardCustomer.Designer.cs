@@ -1,4 +1,4 @@
-﻿namespace plantify
+﻿namespace plantify.Views
 {
     partial class FormDashboardCustomer
     {
